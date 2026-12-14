@@ -18,7 +18,7 @@ export const en: Dictionary = {
     switchPlaceholder: 'Sliding switch at the top: Stats | Table (swipe to switch)',
     stats: {
       totalBags: 'Total bags',
-      zeroStockCodes: 'Out-of-stock codes',
+      zeroStockCodes: 'Out of stock',
       monthIn: 'Stocked in this month',
       monthOut: 'Stocked out this month',
     },

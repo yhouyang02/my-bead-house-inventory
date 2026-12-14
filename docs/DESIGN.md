@@ -122,6 +122,16 @@ language switch.
   must match it, so a missing translation is a type error.
 - Terminology: 入库 = Stock in · 出库 = Stock out · 色号 = color code · 色系 = series /
   palette · 袋 = bag · 流水 = ledger / transactions · 盘点 = stocktake.
+- UI terms (en): tabs Guide / Dashboard / Stock · Stats / Table · Look up / Record ·
+  "Stock in (restock)" / "Stock out (to shelf)" · "Bags left" · "Out of stock".
+- English needs real localization, not word-for-word translation:
+  - Plurals: `1 bag`, `0 bags`, `n bags` (Chinese has no plural: `n 袋`). Use a plural-aware helper.
+  - Dates and times follow the language: zh `2026-11-02` / `11-02 14:05`; en `Nov 2, 2026` /
+    `Nov 2, 2:05 PM`. Stored values stay ISO.
+  - Month labels: zh `本月入库`; en `Stocked in · Nov`.
+  - English strings run longer: labels must wrap or truncate gracefully, chip rows scroll
+    horizontally, and no fixed-width containers for text.
+  - Series display names: `nameEn` in palettes.json, e.g. A Yellow-Orange, B Green, C Blue-Cyan.
 
 ## Roadmap after 1.0
 
