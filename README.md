@@ -42,6 +42,9 @@ npm run lint
 
 ## Milestones
 
+Every milestone ships its UI in both Chinese and English. A milestone is done when typecheck, lint
+and tests pass and the new screens have been checked on a phone in both languages.
+
 - [x] M0 Environment setup
 - [x] M1 App skeleton (three tabs)
 - [ ] M2 Data layer (CSV ledger, stock calculation, unit tests)
@@ -49,4 +52,4 @@ npm run lint
 - [ ] M4 Dashboard (Stats / Table sliding switch, stock distribution bar chart)
 - [ ] M5 Import / export, full MARD 221 palette
 - [ ] M6 Guide screen
-- [ ] M7 Polish and release 1.0
+- [ ] M7 Polish and release 1.0 (adds Chinese README and docs)

@@ -47,3 +47,8 @@ Docs: https://docs.expo.dev/eas/index.md
   `src/i18n/locales/zh.ts` and `src/i18n/locales/en.ts` and read it with `useI18n()`; never hard-code
   UI text in components.
 - Product and data design lives in `docs/DESIGN.md`; keep it current when a decision changes.
+- Bilingual UI is part of every milestone, not a later pass. A milestone is done only when every
+  new or changed screen works in both Chinese and English and follows the localization rules in
+  `docs/DESIGN.md` (plurals, date/time formats, longer English text).
+- Docs (README, `docs/`) are English-only for now. Chinese versions are added in the release
+  milestone (M7); do not add Chinese notes to docs before then.
