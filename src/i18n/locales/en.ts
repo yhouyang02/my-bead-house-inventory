@@ -11,6 +11,7 @@ export const en: Dictionary = {
   common: {
     bags: 'bags',
     version: (v: string) => `Version ${v}`,
+    devBuild: 'Development build',
   },
   dashboard: {
     title: 'Dashboard',

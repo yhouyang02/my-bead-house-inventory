@@ -52,3 +52,5 @@ Docs: https://docs.expo.dev/eas/index.md
   `docs/DESIGN.md` (plurals, date/time formats, longer English text).
 - Docs (README, `docs/`) are English-only for now. Chinese versions are added in the release
   milestone (M7); do not add Chinese notes to docs before then.
+- Versioning follows SemVer as described in `docs/RELEASING.md`. Do not bump the version, tag or
+  create releases unless asked.

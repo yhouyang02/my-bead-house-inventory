@@ -1,11 +1,10 @@
-import Constants from 'expo-constants';
-
 import { ThemedText } from '@/components/themed-text';
 import { Card } from '@/components/ui/card';
 import { Placeholder } from '@/components/ui/placeholder';
 import { Screen } from '@/components/ui/screen';
 import { Segmented } from '@/components/ui/segmented';
 import { DICTIONARIES, useI18n, type Language } from '@/i18n';
+import { appVersion, isUnversioned } from '@/lib/version';
 
 const LANGUAGES: Language[] = ['zh', 'en'];
 
@@ -48,7 +47,7 @@ export default function GuideScreen() {
       </Card>
 
       <ThemedText type="small" themeColor="textSecondary" style={{ textAlign: 'center' }}>
-        {t.common.version(Constants.expoConfig?.version ?? '-')}
+        {isUnversioned ? t.common.devBuild : t.common.version(appVersion)}
       </ThemedText>
     </Screen>
   );

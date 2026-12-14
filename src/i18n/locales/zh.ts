@@ -12,6 +12,7 @@ export const zh = {
   common: {
     bags: '袋',
     version: (v: string) => `版本 ${v}`,
+    devBuild: '开发版',
   },
   dashboard: {
     title: '视图',

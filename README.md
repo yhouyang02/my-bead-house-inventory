@@ -40,6 +40,12 @@ npm run lint
 - The app UI is **bilingual (Chinese / English)**, Chinese by default. All user-facing strings live in
   `src/i18n/locales/` — never hard-code UI text in components.
 
+## Versioning
+
+[Semantic Versioning](https://semver.org/). No version number until the app is feature-complete,
+`0.x.y` for small-scale betas, `1.0.0` for the first public release. Details and the release
+checklist are in [docs/RELEASING.md](docs/RELEASING.md).
+
 ## Milestones
 
 Every milestone ships its UI in both Chinese and English. A milestone is done when typecheck, lint
