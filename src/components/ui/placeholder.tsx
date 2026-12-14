@@ -4,7 +4,7 @@ import { ThemedText } from '@/components/themed-text';
 import { Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 
-/** 开发阶段的占位提示：说明该区域会在哪个里程碑实现 */
+/** Development-only placeholder showing which milestone will implement this area. */
 export function Placeholder({ text, milestone }: { text: string; milestone: string }) {
   const theme = useTheme();
   return (

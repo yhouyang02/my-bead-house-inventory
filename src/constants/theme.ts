@@ -1,8 +1,8 @@
 import { Platform } from 'react-native';
 
 /**
- * 全局配色。浅色 / 深色两套，跟随系统切换。
- * accent：主题色；danger：零库存、错误；success：入库。
+ * App color tokens, with light and dark variants that follow the system setting.
+ * accent: brand color; danger: out of stock and errors; success: stock in.
  */
 export const Colors = {
   light: {
@@ -56,6 +56,6 @@ export const Radius = {
   large: 20,
 } as const;
 
-/** 原生底部 Tab 栏大致高度，页面底部留白用 */
+/** Approximate height of the native bottom tab bar, used as bottom padding. */
 export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
 export const MaxContentWidth = 800;

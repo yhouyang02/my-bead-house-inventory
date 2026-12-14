@@ -5,16 +5,19 @@ import { Card } from '@/components/ui/card';
 import { Placeholder } from '@/components/ui/placeholder';
 import { Screen } from '@/components/ui/screen';
 import { Spacing } from '@/constants/theme';
-
-const STATS = ['仓库总袋数', '零库存色号', '本月入库', '本月出库'];
+import { useI18n } from '@/i18n';
 
 export default function DashboardScreen() {
+  const { t } = useI18n();
+  const d = t.dashboard;
+  const stats = [d.stats.totalBags, d.stats.zeroStockCodes, d.stats.monthIn, d.stats.monthOut];
+
   return (
-    <Screen title="视图" subtitle="仓库库存一览">
-      <Placeholder text="顶部滑动开关：统计 | 表格（左右滑动切换）" milestone="M4" />
+    <Screen title={d.title} subtitle={d.subtitle}>
+      <Placeholder text={d.switchPlaceholder} milestone="M4" />
 
       <View style={styles.grid}>
-        {STATS.map((label) => (
+        {stats.map((label) => (
           <Card key={label} style={styles.stat}>
             <ThemedText type="small" themeColor="textSecondary">
               {label}
@@ -24,8 +27,8 @@ export default function DashboardScreen() {
         ))}
       </View>
 
-      <Card title="库存分布">
-        <Placeholder text="柱状图：剩余 0 / 1 / 2 / 3 / 4 / 5+ 袋的色号数量" milestone="M4" />
+      <Card title={d.distribution}>
+        <Placeholder text={d.distributionPlaceholder} milestone="M4" />
       </Card>
     </Screen>
   );

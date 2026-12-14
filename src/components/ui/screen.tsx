@@ -12,7 +12,7 @@ type Props = {
   children: ReactNode;
 };
 
-/** 每个 Tab 页面的通用外壳：安全区、大标题、可滚动内容 */
+/** Shared shell for every tab screen: safe area, large title, scrollable content. */
 export function Screen({ title, subtitle, children }: Props) {
   const insets = useSafeAreaInsets();
   const theme = useTheme();

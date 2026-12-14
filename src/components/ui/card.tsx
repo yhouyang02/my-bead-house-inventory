@@ -11,7 +11,7 @@ type Props = {
   style?: ViewStyle;
 };
 
-/** 圆角白底卡片，页面上的基本内容块 */
+/** Rounded card: the basic content block on a screen. */
 export function Card({ title, children, style }: Props) {
   const theme = useTheme();
   return (

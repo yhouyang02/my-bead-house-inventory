@@ -1,33 +1,52 @@
-# 拼豆库存（my-bead-house-inventory）
+# my-bead-house-inventory
 
-拼豆手工店的仓库库存管理 App。iOS / 安卓跨平台，数据全部存在本机（明文 CSV / JSON，可导出导入）。
+A warehouse inventory app for small perler/fuse bead shops (拼豆店). Cross-platform (iOS and Android)
+from a single codebase. All data stays on the device as plain-text CSV/JSON that can be exported and
+imported. Free, no account, no server.
 
-- 技术栈：Expo SDK 58 · React Native · TypeScript · Expo Router（原生底部 Tab）
-- 三个页面：说明 / 视图 / 表单
+- **Stack:** Expo SDK 58 · React Native · TypeScript · Expo Router (native bottom tabs)
+- **Screens:** Guide · Dashboard · Stock
+- **UI languages:** Chinese (default) and English
 
-## 本地运行（Windows）
+See [docs/DESIGN.md](docs/DESIGN.md) for the product and data design.
+
+## Run locally (Windows)
 
 ```bash
 npm install
 npx expo start
 ```
 
-手机安装 Expo Go，与电脑连同一 Wi-Fi，扫描终端二维码。连不上时改用 `npx expo start --tunnel`。
+Install **Expo Go** on your phone, join the same Wi-Fi as your computer and scan the QR code in the
+terminal. If the phone cannot connect, try `npx expo start --tunnel`.
 
-## 开发检查
+Signing in to the Expo CLI on Windows: the browser login flow fails because `cmd.exe` truncates the
+login URL at `&`. Use the password flow instead:
+
+```bash
+npx expo login --no-browser
+```
+
+## Checks
 
 ```bash
 npm run typecheck
 npm run lint
 ```
 
-## 里程碑
+## Project conventions
 
-- [x] M0 环境准备
-- [x] M1 App 框架（三个 Tab）
-- [ ] M2 数据层（流水 CSV、库存计算、单元测试）
-- [ ] M3 表单页（查询、入库 / 出库）
-- [ ] M4 视图页（统计 / 表格滑动切换、库存分布柱状图）
-- [ ] M5 导入导出、完整 MARD 221 色
-- [ ] M6 说明页
-- [ ] M7 打磨与发布 1.0
+- Code, comments, identifiers, commit messages and docs are written in **English**.
+- The app UI is **bilingual (Chinese / English)**, Chinese by default. All user-facing strings live in
+  `src/i18n/locales/` — never hard-code UI text in components.
+
+## Milestones
+
+- [x] M0 Environment setup
+- [x] M1 App skeleton (three tabs)
+- [ ] M2 Data layer (CSV ledger, stock calculation, unit tests)
+- [ ] M3 Stock screen (look up, stock in / stock out)
+- [ ] M4 Dashboard (Stats / Table sliding switch, stock distribution bar chart)
+- [ ] M5 Import / export, full MARD 221 palette
+- [ ] M6 Guide screen
+- [ ] M7 Polish and release 1.0
